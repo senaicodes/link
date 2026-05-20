@@ -1,0 +1,309 @@
+:root {
+  color: #17201b;
+  background: #f7f5ef;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  cursor: pointer;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.navbar {
+  align-items: center;
+  background: #153d35;
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  padding: 18px clamp(18px, 4vw, 54px);
+}
+
+.brand {
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+
+.nav-links {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.nav-links a,
+.text-button {
+  background: transparent;
+  border-radius: 8px;
+  color: #e8fff7;
+  padding: 9px 12px;
+}
+
+.nav-links a.active {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.nav-links .nav-cta,
+.text-button {
+  background: #ffcf5a;
+  color: #1d211f;
+  font-weight: 700;
+}
+
+.page-shell {
+  margin: 0 auto;
+  max-width: 1120px;
+  padding: clamp(26px, 5vw, 58px) clamp(18px, 4vw, 42px);
+}
+
+.page-section,
+.dashboard {
+  display: grid;
+  gap: 24px;
+}
+
+.section-heading {
+  max-width: 760px;
+}
+
+.eyebrow {
+  color: #4f6f66;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  margin: 0 0 10px;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  line-height: 0.98;
+  margin-bottom: 0;
+  max-width: 880px;
+}
+
+.country-grid,
+.profile-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.country-button,
+.user-card,
+.auth-panel,
+.profile-form,
+.notice,
+.error,
+.search-result {
+  border: 1px solid #d8d8cd;
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.country-button {
+  align-items: center;
+  background: #153d35;
+  color: #ffffff;
+  display: inline-flex;
+  justify-content: center;
+  min-height: 72px;
+  padding: 22px;
+  text-align: center;
+}
+
+.country-button span {
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.country-button:hover,
+.country-button:focus-visible {
+  background: #215e51;
+}
+
+.search-bar {
+  display: grid;
+  gap: 8px;
+  max-width: 720px;
+}
+
+.search-bar span,
+.profile-form label,
+.auth-panel label {
+  color: #365047;
+  font-weight: 800;
+}
+
+input,
+textarea {
+  border: 1px solid #c8cbc2;
+  border-radius: 8px;
+  color: #17201b;
+  margin-top: 8px;
+  outline: none;
+  padding: 13px 14px;
+  width: 100%;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #153d35;
+  box-shadow: 0 0 0 3px rgba(21, 61, 53, 0.14);
+}
+
+.user-card {
+  display: grid;
+  gap: 22px;
+  min-height: 210px;
+  padding: 22px;
+}
+
+.user-card h3 {
+  font-size: 1.35rem;
+  margin-bottom: 8px;
+}
+
+.user-card p {
+  color: #52645e;
+  line-height: 1.55;
+  margin-bottom: 0;
+}
+
+.user-card-footer {
+  align-items: center;
+  align-self: end;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.user-card-footer a,
+button {
+  background: #153d35;
+  border-radius: 8px;
+  color: #ffffff;
+  font-weight: 800;
+  padding: 12px 16px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.auth-panel {
+  display: grid;
+  gap: 18px;
+  margin: 0 auto;
+  max-width: 520px;
+  padding: clamp(22px, 4vw, 34px);
+}
+
+.auth-panel h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.auth-panel form,
+.profile-form {
+  display: grid;
+  gap: 16px;
+}
+
+.profile-form {
+  max-width: 720px;
+  padding: clamp(18px, 4vw, 28px);
+}
+
+.notice {
+  background: #fff7df;
+  padding: 16px;
+}
+
+.error {
+  background: #ffe9e4;
+  color: #8f2417;
+  padding: 16px;
+}
+
+.muted,
+.form-message {
+  color: #5d6c67;
+  line-height: 1.55;
+}
+
+.back-link {
+  color: #153d35;
+  font-weight: 800;
+}
+
+.profile-list {
+  display: grid;
+  gap: 10px;
+  max-width: 760px;
+}
+
+.search-result {
+  display: grid;
+  gap: 4px;
+  padding: 16px;
+}
+
+.search-result span {
+  color: #365047;
+}
+
+.search-result small {
+  color: #697771;
+}
+
+@media (max-width: 680px) {
+  .navbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .nav-links {
+    justify-content: flex-start;
+  }
+}
